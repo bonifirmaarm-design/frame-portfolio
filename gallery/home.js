@@ -43,8 +43,8 @@
     title.querySelector("b").textContent = name;
     title.querySelector("span").textContent =
       item.querySelector(".entry-text p").textContent;
-    title.href = item.querySelector(".movie").href;
     portal.href = item.querySelector(".try").href;
+    title.href = portal.href;
     portal.setAttribute(
       "aria-label",
       (ru() ? "На сайт " : "Visit site of ") + name,
