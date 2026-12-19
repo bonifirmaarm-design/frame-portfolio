@@ -991,6 +991,8 @@ body:has(dialog[open]) {
   }
   header.open nav {
     visibility: visible;
+    /* Make the first link focusable immediately, before the entrance animation. */
+    transition-property: opacity, transform;
     transform: none;
     opacity: 1;
   }

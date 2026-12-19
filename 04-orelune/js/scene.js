@@ -336,11 +336,12 @@ export function createScene(canvas, zone, reduce) {
     dy = 0,
     dragging = false,
     origin = 0,
+    originY = 0,
     dragStart = 0;
 
   const motion = { progress: 0 };
   let playing = true;
-  const layoutMode = matchMedia('(max-width:840px),(max-aspect-ratio:9/10)');
+  const layoutMode = matchMedia('(max-width:840px) and (min-height:700px),(max-width:840px) and (orientation:portrait),(max-aspect-ratio:9/10)');
   const layout = () => {
     width = canvas.clientWidth;
     height = canvas.clientHeight;
@@ -371,11 +372,19 @@ export function createScene(canvas, zone, reduce) {
     if (e.button !== 0) return;
     dragging = true;
     origin = e.clientX;
+    originY = e.clientY;
     dragStart = drag;
     zone.classList.add('dragging');
     zone.setPointerCapture(e.pointerId);
   });
   zone.addEventListener('pointerup', release);
+  // Keep the tap following a horizontal spin available for the finish controls.
+  zone.addEventListener('touchmove', (e) => {
+    if (!dragging || !e.cancelable || e.touches.length !== 1) return;
+    const finger = e.touches[0];
+    if (Math.abs(finger.clientX - origin) > Math.abs(finger.clientY - originY) * 1.5)
+      e.preventDefault();
+  }, { passive: false });
   zone.addEventListener('lostpointercapture', release);
   zone.addEventListener('pointermove', (e) => {
     if (dragging) {
@@ -404,9 +413,11 @@ export function createScene(canvas, zone, reduce) {
     last = now;
     dirty = false;
     const s = reduce ? 1 : 1 - Math.exp(-delta * 8);
-    if (playing && !reduce) tilt += delta;
-    dx += (tx - dx) * s;
-    dy += (ty - dy) * s;
+    if (playing && !reduce) {
+      tilt += delta;
+      dx += (tx - dx) * s;
+      dy += (ty - dy) * s;
+    }
     const t = tilt * 0.46,
       progress = motion.progress;
     // The full composition lives in a single camera. Shift the optical centre for

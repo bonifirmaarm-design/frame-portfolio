@@ -33,6 +33,10 @@ function toggle(on) {
   if (on) $('#links a').focus({ preventScroll: true });
 }
 $('#menu').onclick = () => toggle(!$('#links').classList.contains('open'));
+matchMedia('(max-width: 910px)').addEventListener('change', () => toggle(false));
+document.addEventListener('focusin', (event) => {
+  if ($('#links').classList.contains('open') && !event.target.closest('header')) toggle(false);
+});
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && $('#links').classList.contains('open')) {
     toggle(false);
@@ -102,7 +106,11 @@ if (endpoint) {
   status.textContent = '';
   submit.firstChild.textContent = 'Send brief ';
 }
-for (const el of form.elements) el.oninput = () => el.setCustomValidity('');
+const formHint = status.textContent;
+form.addEventListener('input', (event) => {
+  event.target.setCustomValidity('');
+  if (!submit.disabled) status.textContent = formHint;
+});
 form.onsubmit = async (e) => {
   e.preventDefault();
   for (const field of form.querySelectorAll('[minlength]')) {

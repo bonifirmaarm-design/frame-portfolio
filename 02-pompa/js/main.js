@@ -100,6 +100,27 @@ function change(step) {
 $('.next').onclick = () => change(1);
 $('.prev').onclick = () => change(-1);
 $('.spin').onclick = () => scene?.spin();
+// Keep a horizontal spin from swallowing the next flavour or preset tap as a fling stop.
+for (const surface of [$('.hero'), $('#carton')]) {
+  let start;
+  surface.addEventListener(
+    'touchstart',
+    (e) => {
+      start = e.touches.length === 1 && !e.target.closest('button,a') ? e.touches[0] : null;
+    },
+    { passive: true },
+  );
+  surface.addEventListener(
+    'touchmove',
+    (e) => {
+      if (!start || !e.cancelable || e.touches.length !== 1) return;
+      const finger = e.touches[0];
+      if (Math.abs(finger.clientX - start.clientX) > Math.abs(finger.clientY - start.clientY) * 1.5)
+        e.preventDefault();
+    },
+    { passive: false },
+  );
+}
 buttons.forEach((b, i) => (b.onclick = () => change(i - index)));
 profile(0);
 const recipes = all('[data-recipe]');

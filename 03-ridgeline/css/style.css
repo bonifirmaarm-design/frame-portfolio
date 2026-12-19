@@ -1306,3 +1306,19 @@ footer {
     margin-top: 12px;
   }
 }
+
+/* Sticky chapter controls must fit the viewport even in phone landscape. */
+@media (max-height: 529px) {
+  .stage { min-height: 0; }
+  header { padding-top: 10px; }
+  .mast { top: max(60px, 17svh); }
+  .mast h1 { font-size: min(25vw, 32svh); scale: 1 1; margin-top: 0; }
+  .ascend { gap: 6px; }
+  .ascend span { width: 36px; height: 36px; }
+  .caption, .chronicle { bottom: 3svh; }
+  .log article { padding-bottom: max(56px, 15svh); }
+  .log article > div { max-width: min(87vw, 420px); }
+  .log article h2 { font-size: min(11svh, 52px); margin-block: 0.17em; }
+  .log article p:not(.small) { font-size: 14px; line-height: 1.35; }
+  .log article .button { margin-top: 9px; }
+}

@@ -78,6 +78,7 @@ function setClose(closed) {
   if (document.body.classList.contains('still')) poster();
 }
 join.addEventListener('click', () => setClose(join.getAttribute('aria-pressed') !== 'true'));
+$('canvas').addEventListener('webglcontextlost', poster);
 import('./scene.js')
   .then(async ({ makeSpeaker }) => {
     speaker = await makeSpeaker($('canvas'), reduced);
@@ -134,6 +135,12 @@ plan();
 const form = $('form'),
   status = $('[role=status]');
 if (form.dataset.endpoint) status.textContent = '';
+else {
+  const demoNotice = status.textContent;
+  form.addEventListener('input', () => {
+    if (status.textContent !== demoNotice) status.textContent = demoNotice;
+  });
+}
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (!form.dataset.endpoint) {

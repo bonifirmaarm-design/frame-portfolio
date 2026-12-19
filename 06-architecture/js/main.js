@@ -13,6 +13,7 @@ function disclose(open) {
   if (open) el('#links a').focus({ preventScroll: true });
 }
 menu.onclick = () => disclose(!header.classList.contains('open'));
+matchMedia('(max-width: 840px), (max-aspect-ratio: 9/10)').addEventListener('change', () => disclose(false));
 document.addEventListener('click', (event) => {
   if (!menu.contains(event.target)) disclose(false);
 });
@@ -146,7 +147,7 @@ document.addEventListener('keydown', (event) => {
   event.preventDefault();
   select(index + (event.key === 'ArrowRight' ? 1 : -1));
 });
-for (const surface of all('.source,.slide')) {
+for (const surface of all('.source,.slide,#maquette')) {
   let start;
   surface.addEventListener(
     'touchstart',
@@ -155,6 +156,18 @@ for (const surface of all('.source,.slide')) {
     },
     { passive: true },
   );
+  surface.addEventListener(
+    'touchmove',
+    (event) => {
+      if (!start || !event.cancelable || event.touches.length !== 1) return;
+      const finger = event.touches[0];
+      // Avoid a native fling swallowing the next tap after a swipe or rotation.
+      if (Math.abs(finger.clientX - start.clientX) > Math.abs(finger.clientY - start.clientY) * 1.5)
+        event.preventDefault();
+    },
+    { passive: false },
+  );
+  if (surface.id === 'maquette') continue; // Its pointer handler rotates the model.
   surface.addEventListener(
     'touchend',
     (event) => {

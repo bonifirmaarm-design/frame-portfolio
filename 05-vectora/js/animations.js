@@ -5,6 +5,8 @@ export function choreography(getScene) {
   const pins = stage.querySelector('.pins');
   const aperture = stage.querySelector('.aperture');
   const pass = stage.querySelector('.pass');
+  const platform = document.querySelector('.platform-stage');
+  const survey = document.querySelector('.survey');
   const clamp = (x) => Math.min(1, Math.max(0, x));
   const ease = (a, b, x) => {
     const u = clamp((x - a) / (b - a));
@@ -14,8 +16,12 @@ export function choreography(getScene) {
     const t = Math.max(0, -stage.parentElement.getBoundingClientRect().top / stage.offsetHeight);
     stage.parentElement.style.setProperty('--departure', ease(0.01, 0.48, t));
     stage.style.setProperty('--tracking', ease(0.12, 1.12, t));
-    stage.parentElement.style.setProperty('--labels', ease(0.73, 1.06, t) * (1 - ease(1.63, 1.95, t)));
-    stage.parentElement.style.setProperty('--survey-ui', ease(3.018, 3.319, t));
+    const labels = ease(0.73, 1.06, t) * (1 - ease(1.63, 1.95, t));
+    const surveyOpacity = ease(3.018, 3.319, t);
+    stage.parentElement.style.setProperty('--labels', labels);
+    stage.parentElement.style.setProperty('--survey-ui', surveyOpacity);
+    platform.classList.toggle('faded', !labels);
+    survey.classList.toggle('faded', !surveyOpacity);
     const show = t > 0.72 && t < 1.88 && !document.body.classList.contains('no-gl');
     pins.inert = !show;
     pins.style.opacity = show ? ease(0.72, 1.03, t) * (1 - ease(1.63, 1.88, t)) : 0;

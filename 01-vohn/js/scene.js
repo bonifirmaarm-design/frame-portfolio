@@ -540,11 +540,20 @@ export async function makeSpeaker(canvas, reduce) {
     renderer.setSize(width, height, false);
     request();
   }
+  let startX, startY;
   canvas.addEventListener('pointerdown', (e) => {
     dragging = true;
-    progress = e.clientX;
+    startX = progress = e.clientX;
+    startY = e.clientY;
     canvas.setPointerCapture(e.pointerId);
   });
+  // Keep the finish buttons responsive immediately after rotating the speaker.
+  canvas.addEventListener('touchmove', (e) => {
+    if (!dragging || !e.cancelable || e.touches.length !== 1) return;
+    const finger = e.touches[0];
+    if (Math.abs(finger.clientX - startX) > Math.abs(finger.clientY - startY) * 1.5)
+      e.preventDefault();
+  }, { passive: false });
   canvas.addEventListener('pointermove', (e) => {
     if (dragging) {
       angle += ((e.clientX - progress) * 5.35) / width;

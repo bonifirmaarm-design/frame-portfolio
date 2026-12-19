@@ -241,6 +241,7 @@ function openPage(next,stack=true) {
   sheet.innerHTML=`<div class="panel">${historyStack.length?`<button data-back aria-label="Back">${icon('right',true)}</button>`:''}
     <button data-close aria-label="Close">${icon('close')}</button>
     ${title?`<h2 id="title">${title}</h2>`:''}${content}</div>`
+  if (page==='product') bindHorizontalSwipe($('[data-zoom]'),changeImage)
   if (!sheet.open) {
     sheet.showModal()
     document.body.classList.add('locked')
@@ -270,16 +271,24 @@ sheet.addEventListener('submit',e=>{
   save()
   openPage('done',false)
 })
-let start
-sheet.addEventListener('touchstart',e=>{
-  start=e.target.closest('[data-zoom]')?e.touches[0]:null
-},{passive:true})
-sheet.addEventListener('touchend',e=>{
-  if (!start) return
-  const end=e.changedTouches[0]
-  if (Math.abs(end.clientX-start.clientX)>42 && Math.abs(end.clientY-start.clientY)<40) changeImage()
-  start=null
-},{passive:true})
+function bindHorizontalSwipe(surface,onSwipe) {
+  let start
+  surface.addEventListener('touchstart',e=>{
+    start=e.touches.length===1 ? e.touches[0] : null
+  },{passive:true})
+  surface.addEventListener('touchmove',e=>{
+    if (!start || !e.cancelable || e.touches.length!==1) return
+    const finger=e.touches[0]
+    // Keep vertical scrolling, but prevent a horizontal fling from eating the next tap.
+    if (Math.abs(finger.clientX-start.clientX)>1.5*Math.abs(finger.clientY-start.clientY)) e.preventDefault()
+  },{passive:false})
+  if (onSwipe) surface.addEventListener('touchend',e=>{
+    if (!start) return
+    const end=e.changedTouches[0]
+    if (Math.abs(end.clientX-start.clientX)>42 && Math.abs(end.clientY-start.clientY)<40) onSwipe()
+    start=null
+  },{passive:true})
+}
 sheet.addEventListener('keydown',e=>{
   if (page==='product' && ['ArrowLeft','ArrowRight'].includes(e.key)) { e.preventDefault();changeImage() }
 })
@@ -355,6 +364,7 @@ const lab=new IntersectionObserver(async entries=>{
     if (location.protocol==='file:' || !document.createElement('canvas').getContext('webgl2')) return
     const {studio}=await import('./studio.js')
     canvas=studio($('#viewer'),picks.lido.tone)
+    bindHorizontalSwipe($('#viewer canvas'))
   } catch { $('#viewer').classList.remove('ready'); $('.controls').hidden=true }
 },{rootMargin:'180px'})
 lab.observe($('#studio'))

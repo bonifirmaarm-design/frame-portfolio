@@ -565,9 +565,16 @@ export function createFarm(el, reduced) {
   canvas.addEventListener('pointerdown', (e) => {
     if (e.button !== 0 || !e.isPrimary) return;
     canvas.setPointerCapture(e.pointerId);
-    drag = { id: e.pointerId, x: e.clientX, from: target + cursor };
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, from: target + cursor };
     cursor = 0;
   });
+  // Keep the model controls responsive immediately after a horizontal drag.
+  canvas.addEventListener('touchmove', (e) => {
+    if (!drag || !e.cancelable || e.touches.length !== 1) return;
+    const finger = e.touches[0];
+    if (Math.abs(finger.clientX - drag.x) > Math.abs(finger.clientY - drag.y) * 1.5)
+      e.preventDefault();
+  }, { passive: false });
   canvas.addEventListener('pointermove', (e) => {
     if (drag && drag.id === e.pointerId) target = drag.from + ((e.clientX - drag.x) * 5) / canvas.clientWidth;
     else if (e.pointerType === 'mouse' && !soft && !reduced.matches) {

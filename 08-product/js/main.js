@@ -253,6 +253,8 @@ function inspect(i) {
 }
 $('#detail .round').onclick = () => $('#detail').close();
 $('#detail').onclick = (e) => {
+  // Keyboard activation of a child button reports (0, 0), outside the dialog.
+  if (e.target !== e.currentTarget) return;
   const b = e.currentTarget.getBoundingClientRect();
   if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom)
     e.currentTarget.close();

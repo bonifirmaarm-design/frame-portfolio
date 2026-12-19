@@ -24,7 +24,10 @@ const form = document.querySelector('form');
 const status = form.querySelector('[role=status]'),
   submit = form.querySelector('button');
 const endpoint = form.dataset.endpoint;
-submit.disabled = false;
+const demoNotice = status.textContent;
+function resetPreview() {
+  if (!endpoint && status.textContent !== demoNotice) status.textContent = demoNotice;
+}
 if (endpoint) {
   status.textContent = 'Your enquiry goes directly to our guide bureau.';
   submit.firstChild.textContent = 'Send enquiry ';
@@ -32,7 +35,7 @@ if (endpoint) {
 document.querySelectorAll('[data-choice]').forEach((a) =>
   a.addEventListener('click', () => {
     form.elements.peak.value = a.dataset.choice;
-    if (!endpoint) status.textContent = 'Demo form. Your details stay in this browser.';
+    resetPreview();
   }),
 );
 form.addEventListener('input', () => {
@@ -40,7 +43,7 @@ form.addEventListener('input', () => {
   notes.setCustomValidity(
     notes.value.trim().length < 12 ? 'Please add a few details about your trip.' : '',
   );
-  if (!endpoint) status.textContent = 'Demo form. Your details stay in this browser.';
+  resetPreview();
 });
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -66,6 +69,7 @@ form.addEventListener('submit', async (e) => {
     submit.disabled = false;
   }
 });
+submit.disabled = false;
 
 const root = document.querySelector('#journey');
 let steer,
@@ -104,6 +108,7 @@ buttons.forEach((el, i) =>
     expedition = i;
     refreshRoute();
     form.elements.peak.value = el.textContent;
+    resetPreview();
   }),
 );
 form.elements.peak.addEventListener('change', () => {

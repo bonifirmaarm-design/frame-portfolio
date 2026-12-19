@@ -59,7 +59,7 @@ export function animate(model, reduce) {
     sequence.fromTo('.set', { scale: 1 }, { scale: 1.32, duration: 0.59, ease: 'power1.inOut' }, 0);
     if (!model)
       sequence.to('.still', { scale: 3.14, left: '50%', duration: 0.49, ease: 'power1.inOut' }, 0.11);
-    const portrait = matchMedia('(max-width:840px),(max-aspect-ratio:9/10)');
+    const portrait = matchMedia('(max-width:840px) and (min-height:700px),(max-width:840px) and (orientation:portrait),(max-aspect-ratio:9/10)');
     sequence.fromTo(
       '.portrait figure',
       {

@@ -1124,6 +1124,9 @@ main #mix {
   inset: 0;
   cursor: grab;
 }
+.crate canvas[hidden] {
+  display: none;
+}
 .crate canvas:active {
   cursor: grabbing;
 }

@@ -4,9 +4,25 @@
   const root = new URL("../", d.currentScript.src),
     rootPath = root.pathname;
   const rel = location.pathname.slice(rootPath.length);
-  const local = !d.querySelector("base") && rel.startsWith("cases/") ? "../" : "./";
+  const hasBase = Boolean(d.querySelector("base[href]"));
+  const isCase = !hasBase && rel.startsWith("cases/");
+  const local = isCase ? "../" : "./";
   const header = d.getElementById("site-header"),
     footer = d.getElementById("site-footer");
+  // A horizontal swipe belongs to the interactive surface. Otherwise a browser
+  // can consume the next button tap to stop a fling that never scrolled.
+  for (const surface of d.querySelectorAll(".portal, #p-canvas")) {
+    let start;
+    surface.addEventListener("touchstart", (event) => {
+      start = event.touches.length === 1 ? event.touches[0] : null;
+    }, { passive: true });
+    surface.addEventListener("touchmove", (event) => {
+      if (!start || !event.cancelable || event.touches.length !== 1) return;
+      const finger = event.touches[0];
+      if (Math.abs(finger.clientX - start.clientX) > Math.abs(finger.clientY - start.clientY) * 1.5)
+        event.preventDefault();
+    }, { passive: false });
+  }
   const logo =
     '<a class="f-logo" href="' +
     local +
@@ -21,7 +37,7 @@
   ];
   function row([path, en, ru]) {
     const active =
-      path === local + rel || (rel.startsWith("cases/") && en === "Work");
+      path === local + rel || (isCase && en === "Work");
     return (
       '<a href="' +
       path +
@@ -154,6 +170,13 @@
       const url = new URL(location.href);
       url.searchParams.set("lang", lang);
       history.replaceState(history.state, "", url);
+    }
+    // On a nested 404 the base URL points at the site root. Keep in-page
+    // links on the current document, including the selected language.
+    if (hasBase) {
+      skip.href = new URL("#main", location.href).href;
+      const top = footer?.querySelector(".f-top");
+      if (top) top.href = new URL("#site-header", location.href).href;
     }
     window.dispatchEvent(
       new CustomEvent("frame:language", { detail: { lang } }),

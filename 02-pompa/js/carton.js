@@ -193,13 +193,14 @@ async function assemble(canvas, reduced, flavours) {
   new ResizeObserver(size).observe(canvas);
   new IntersectionObserver(
     ([entry]) => {
-      insideView = entry.isIntersecting;
+      insideView = entry.isIntersecting && !canvas.hidden;
       paint();
     },
     { rootMargin: '160px' },
   ).observe(canvas);
   canvas.addEventListener('webglcontextlost', () => {
     insideView = false;
+    canvas.hidden = true;
     holder.classList.remove('live');
   });
   let down;

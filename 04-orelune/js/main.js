@@ -36,6 +36,7 @@ const alloys = [
 ];
 const plate = $('.plate img');
 function choose(index) {
+  if (index !== active) resetPreview();
   active = index;
   document
     .querySelectorAll('[data-finish]')
@@ -77,6 +78,11 @@ $('#diameter').oninput = (e) => {
 const form = $('form'),
   status = $('.status'),
   endpoint = form.dataset.endpoint;
+const demoNotice = status.textContent;
+function resetPreview() {
+  if (!endpoint && status.textContent !== demoNotice) status.textContent = demoNotice;
+}
+form.addEventListener('input', resetPreview);
 if (endpoint) status.textContent = 'We will email you to arrange a time.';
 form.onsubmit = async (e) => {
   e.preventDefault();
@@ -109,6 +115,7 @@ form.onsubmit = async (e) => {
     button.disabled = false;
   }
 };
+form.querySelector('[type=submit]').disabled = false;
 const canvas = $('canvas'),
   stage = $('.jewel');
 function fallback() {

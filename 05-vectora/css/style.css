@@ -281,6 +281,9 @@ canvas:active {
 .story :is(a, button) {
   pointer-events: auto;
 }
+.story .faded:not(:has(:focus-visible)) :is(a, button) {
+  pointer-events: none;
+}
 .hero {
   height: var(--vh);
   padding: 0 var(--edge);

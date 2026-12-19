@@ -571,6 +571,13 @@ export async function makeScene(canvas, stage) {
     canvas.setPointerCapture(e.pointerId);
   });
   canvas.addEventListener('lostpointercapture', () => (drag = null));
+  // A horizontal rotation must not consume the next tap as a fling stop.
+  canvas.addEventListener('touchmove', (e) => {
+    if (!drag || !e.cancelable || e.touches.length !== 1) return;
+    const finger = e.touches[0];
+    if (Math.abs(finger.clientX - drag[0]) > Math.abs(finger.clientY - drag[1]) * 1.5)
+      e.preventDefault();
+  }, { passive: false });
   stage.addEventListener('pointermove', (e) => {
     if (drag) {
       spin = drag[2] + (e.clientX - drag[0]) * 0.009;

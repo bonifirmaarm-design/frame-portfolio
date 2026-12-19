@@ -290,6 +290,7 @@ body {
     border-bottom: 1px solid #ffffff35;
   }
   .f-nav.f-open {
+    transition-property: transform, opacity;
     opacity: 1;
     visibility: visible;
     transform: none;
