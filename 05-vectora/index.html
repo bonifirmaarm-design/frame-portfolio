@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <!-- address -->
+  <link rel="canonical" href="https://bonifirmaarm-design.github.io/frame-portfolio/05-vectora/">
+  <meta property="og:url" content="https://bonifirmaarm-design.github.io/frame-portfolio/05-vectora/">
+  <!-- /address -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vectora — Satellite engineering &amp; mission operations</title>
+<meta name="description" content="Fly your Earth observation instrument with Vectora. Explore the VX–1 satellite platform and plan a low Earth orbit mission with our engineering team.">
+<link rel="preload" href="assets/images/terminator.webp" as="image">
+<link rel="icon" href="assets/images/emblem.svg">
+<link rel="preload" href="assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/vendor/gsap.min.js"></script>
+<script defer src="js/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vectora — Satellite engineering &amp; mission operations">
+  <meta property="og:description" content="Fly your Earth observation instrument with Vectora. Explore the VX–1 satellite platform and plan a low Earth orbit mission with our engineering team.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/05-vectora/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vectora — Satellite engineering &amp; mission operations">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/05-vectora/share.jpg">
+  <!-- /share -->
+</head>
+<body id="top">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8" stroke="currentColor" stroke-width="1.7" fill="none"/></symbol>
+</svg>
+<header>
+<a href="#top" class="brand"><img src="assets/images/emblem.svg" width="48" height="36" alt="">Vectora</a>
+<nav id="links"><a href="#platform">Platform</a><a href="#missions">Missions</a><a href="#operations">Services</a><a href="#company">Company</a><a href="#contact" class="mobile">Plan a mission</a></nav>
+<a href="#contact" class="cta">Plan a mission <svg><use href="#arrow"/></svg></a>
+<button id="menu" aria-controls="links" aria-expanded="false">Menu</button>
+</header>
+<main>
+<div class="story">
+  <div class="viewport">
+    <div class="space"></div>
+    <div class="still"></div>
+    <canvas aria-label="Vectora VX–1 Earth observation satellite. Drag to rotate."></canvas>
+    <div class="pins" inert>
+      <button class="pin" aria-label="Locate optics" aria-pressed="true"><i></i><span>Optics</span></button>
+      <button class="pin" aria-label="Locate spacecraft bus" aria-pressed="false"><i></i><span>Bus</span></button>
+      <button class="pin" aria-label="Locate solar arrays" aria-pressed="false"><i></i><span>Arrays</span></button>
+    </div>
+    <div class="aperture"></div>
+    <div class="pass label" aria-hidden="true">VX–1 &nbsp; / &nbsp; Optical acquisition</div>
+  </div>
+  <section class="hero">
+    <div class="copy">
+      <div class="label signal">VX–1 &nbsp; / &nbsp; Earth observation</div>
+      <h1>First light</h1>
+      <p>We build and operate small satellites that track change on Earth.</p>
+    </div>
+    <div class="controls">
+      <a class="explore label" href="#platform"><i><svg><use href="#arrow"/></svg></i>Explore VX–1</a>
+      <div class="camera">
+        <div class="label" aria-live="polite"><span>Flight view</span></div>
+        <button aria-label="Previous camera angle"><svg><use href="#arrow"/></svg></button>
+        <button aria-label="Next camera angle"><svg><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section id="platform" class="platform">
+    <div class="platform-stage">
+      <div class="chapter label"><span class="signal">Platform &nbsp; / &nbsp; VX–1</span><span class="drag">↔ &nbsp; Drag to rotate</span></div>
+      <div class="panel">
+        <div>
+          <div class="tabs">
+            <button aria-pressed="true">Optics</button><button aria-pressed="false">Bus</button><button aria-pressed="false">Arrays</button>
+          </div>
+          <h2>VX–1</h2>
+        </div>
+        <div class="details" aria-live="polite">
+          <div><h3>Six spectral bands</h3><p>From 520 km, the camera samples the ground every three metres. A rigid optical bench isolates it from wheel vibration.</p></div>
+          <div hidden><h3>24 kg payload bay</h3><p>The 110 kg spacecraft carries a dedicated bay for your instruments. Redundant flight computers keep attitude control online during resets.</p></div>
+          <div hidden><h3>480 W in sunlight</h3><p>Two articulated wings turn towards the Sun. The batteries store enough power for eclipse passes and night imaging.</p></div>
+        </div>
+        <a class="explore label" href="#missions"><i><svg><use href="#arrow"/></svg></i>Through the lens</a>
+      </div>
+    </div>
+  </section>
+  <section id="missions">
+    <div class="survey">
+      <div class="chapter label"><span class="signal">Mission profiles</span><span>Simulated image &nbsp; / &nbsp; <b>Visible</b></span></div>
+      <div class="profiles">
+        <div aria-live="polite">
+          <div><h2>Coastal change</h2><p>Separate shallow water from bare sand with green and blue bands. Compare the shoreline after a storm to plan the next survey.</p></div>
+          <div hidden><h2>Crop stress</h2><p>Spot uneven growth before harvest. Near-infrared and red bands reveal changes in leaf cover so agronomists can direct field checks.</p></div>
+          <div hidden><h2>Wildfire recovery</h2><p>Prioritize restoration sites across a burn scar. Compare pre-fire vegetation cover with new growth after the first rains.</p></div>
+        </div>
+        <div class="switcher">
+          <button aria-pressed="true"><span>01</span>Coastal change</button>
+          <button aria-pressed="false"><span>02</span>Crop stress</button>
+          <button aria-pressed="false"><span>03</span>Wildfire recovery</button>
+        </div>
+      </div>
+      <a class="explore label" href="#orbit"><i><svg><use href="#arrow"/></svg></i>Compare altitudes</a>
+    </div>
+  </section>
+</div>
+
+<section id="orbit" class="block">
+  <div>
+    <div class="label signal">Orbit calculator</div>
+    <h2>Find your altitude</h2>
+    <p>Fly lower for finer detail, or higher to cover more ground. Compare a single pass in a circular orbit with the same 2,048-pixel sensor.</p>
+    <label class="label" for="height">Altitude <output id="km">520 km</output></label>
+    <input id="height" type="range" min="400" max="700" step="5" value="520">
+    <div class="readings">
+      <div><small>Orbital period</small><span><output id="period">94.9</output> min</span></div>
+      <div><small>Ground sampling</small><span><output id="res">3.00</output> m/px</span></div>
+      <div><small>Swath width</small><span><output id="swath">6.14</output> km</span></div>
+    </div>
+    <small>Estimates for the VX–1 reference camera at nadir.</small>
+  </div>
+  <figure>
+    <div class="footprint">
+      <div class="area"><div class="sample"></div><i></i></div>
+    </div>
+    <figcaption class="label"><span>Ground coverage</span><span id="type">Coastal change</span></figcaption>
+  </figure>
+</section>
+<section id="operations" class="block">
+  <div class="label signal">Engineering services</div>
+  <h2>One flight team</h2>
+  <div class="duo">
+    <figure>
+      <img src="assets/images/cleanroom.webp" loading="lazy" alt="A gloved engineer aligns the imaging instrument in the cleanroom." width="764" height="508">
+      <figcaption class="label">Payload integration &nbsp; / &nbsp; Optical bench</figcaption>
+    </figure>
+    <div>
+      <details open><summary>01<span>Mission design</span></summary><p>Start with the imagery your team needs. We compare orbits, model target access and deliver a feasibility report with power, thermal and downlink budgets.</p></details>
+      <details><summary>02<span>Integration &amp; test</span></summary><p>Ship your instrument to our integration floor. We verify its interfaces on a flight computer, build the spacecraft and run vibration and thermal vacuum tests before handover to the launch provider.</p></details>
+      <details><summary>03<span>Flight operations</span></summary><p>From first radio contact to end-of-life disposal, our controllers schedule passes, monitor spacecraft health and deliver calibrated imagery to your storage endpoint.</p></details>
+    </div>
+  </div>
+</section>
+<section id="company" class="block duo">
+  <div>
+    <div class="label signal">Vectora &nbsp; / &nbsp; Toulouse, France</div>
+    <h2>From the ground up</h2>
+    <p>In 2018, two flight controllers in Toulouse began building a spacecraft around the requests coming in from the ground. Researchers needed to retask instruments in hours, while the weather still held.</p>
+    <p>Today, the engineers who write our scheduling software sit beside the team that builds the bus. When a new sensor joins the manifest, both teams help it fly.</p>
+  </div>
+  <figure>
+    <img src="assets/images/flight-desk.webp" loading="lazy" alt="Mission operators review ground tracks in the control room." width="764" height="508">
+    <figcaption class="label">Flight operations &nbsp; / &nbsp; Night shift</figcaption>
+  </figure>
+</section>
+<section id="contact" class="block duo">
+  <div>
+    <div class="label signal">Flight desk</div>
+    <h2>Plan a<br>mission</h2>
+    <p>Tell us what you need to observe. Our first review covers instrument fit, target access and a preliminary launch window.</p>
+  </div>
+  <form data-endpoint="">
+    <label>Your name<input name="name" required autocomplete="name" minlength="2" maxlength="80" pattern=".*\S.*"></label>
+    <label>Work email<input type="email" name="email" required autocomplete="email" maxlength="160"></label>
+    <label>Mission objective<textarea name="objective" rows="3" required minlength="10" maxlength="1800"></textarea></label>
+    <button class="cta">Review brief <svg><use href="#arrow"/></svg></button>
+    <small aria-live="polite" id="status">Demo mode. Your brief stays in this browser.</small>
+  </form>
+</section>
+</main>
+<footer><a href="#top" class="brand"><img loading="lazy" src="assets/images/emblem.svg" width="48" height="36" alt="">Vectora</a><small>Self-initiated Concept</small><a class="label" href="#top">Back to top ↑</a></footer>
+</body>
+</html>

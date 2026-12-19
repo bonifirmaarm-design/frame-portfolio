@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <!-- address -->
+  <link rel="canonical" href="https://bonifirmaarm-design.github.io/frame-portfolio/07-commerce/">
+  <meta property="og:url" content="https://bonifirmaarm-design.github.io/frame-portfolio/07-commerce/">
+  <!-- /address -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfaf4">
+  <title>VETROVIA — Riviera Days · Designer Sunglasses</title>
+  <meta name="description" content="Eight sculptural sunglasses inspired by the Italian Riviera. Choose a silhouette, compare acetate colours and explore the Lido design in an interactive 3D studio.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/sun.svg">
+  <link rel="preload" href="assets/fonts/dm.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/store.css">
+  <script defer src="js/vendor/gsap.min.js"></script>
+  <script defer src="js/store.js"></script>
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VETROVIA — Riviera Days · Designer Sunglasses">
+  <meta property="og:description" content="Eight sculptural sunglasses inspired by the Italian Riviera. Choose a silhouette, compare acetate colours and explore the Lido design in an interactive 3D studio.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/07-commerce/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VETROVIA — Riviera Days · Designer Sunglasses">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/07-commerce/share.jpg">
+  <!-- /share -->
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <defs>
+    <symbol id="sun" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M20 0l2 11 5.7-9.5L25 12l9-6-6 9 10.5-2.7L29 18l11 2-11 2 9.5 5.7L28 25l6 9-9-6 2.7 10.5L22 29l-2 11-2-11-5.7 9.5L15 28l-9 6 6-9-10.5 2.7L11 22 0 20l11-2-9.5-5.7L12 15 6 6l9 6-2.7-10.5L18 11Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.2 12.2C-2 5.6 6.7-.8 12 6.2 17.3-.8 26 5.6 20.8 12.2Z"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 6 6"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4.6 7.5h14.8l1.2 14H3.4Zm3.4 2V6a4 4 0 0 1 8 0v3.5"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 9h20M2 15h20"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M2 5v6h6M2.5 11a9 9 0 1 1 2.5 8"/></symbol>
+    <symbol id="orbit" viewBox="0 0 24 24"><path d="M9 8C-2 9 0 16 12 16s14-7 3-8m3 5-3 3 3 3"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </defs>
+</svg>
+<a href="#collection" class="skip">Skip to collection</a>
+<header>
+  <nav aria-label="Main"><button class="mobile" data-open="nav" aria-label="Menu"><svg><use href="#menu"/></svg></button>
+    <a href="#collection">Sunglasses</a><a href="#studio">Frame lab</a><a href="#story">Our story</a>
+  </nav>
+  <a href="#top" class="brand" aria-label="Vetrovia home">VETROVIA</a>
+  <button class="search" data-open="search" aria-label="Search"><svg><use href="#search"/></svg></button>
+  <div class="tools">
+    <button data-open="saved" aria-label="Saved frames"><svg><use href="#heart"/></svg><span id="savedQty"></span></button>
+    <button data-open="bag" aria-label="Shopping bag"><svg><use href="#bag"/></svg><span id="qty">0</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-label="Riviera Days campaign">
+    <img class="coast" alt="Amber Lido sunglasses in the afternoon sun on the Italian Riviera" src="assets/images/coast.webp" width="1860" height="846" fetchpriority="high">
+    <div class="caption">
+      <div class="label"><svg><use href="#sun"/></svg> High summer collection</div>
+      <h1>Riviera<br><i>Days</i></h1>
+      <a class="cta yellow" href="#collection">Shop sunglasses <svg><use href="#right"/></svg></a>
+    </div>
+    <button class="as-worn" data-show="lido" data-colour="amber" aria-label="Shop the look, Lido in Amber, 245 euros">
+      <span class="sample"><img src="assets/images/lido-amber.webp" width="561" height="314" alt=""></span>
+      <span><small>Shop the look</small>Lido in Amber</span><svg><use href="#plus"/></svg>
+    </button>
+  </section>
+  <section id="collection" aria-labelledby="shopHeading">
+    <div class="hrow">
+      <h2 id="shopHeading">Sunglasses <sup aria-live="polite" id="count"></sup></h2>
+      <label class="sort"><span id="sorting">Featured</span><svg><use href="#down"/></svg><select id="sort" aria-label="Sort by">
+        <option value="featured">Featured</option><option value="low">Price, low to high</option>
+        <option value="high">Price, high to low</option><option value="alpha">Name, A–Z</option>
+      </select></label>
+    </div>
+    <div role="group" aria-label="Filter by shape" id="filters"></div>
+    <div id="grid"></div>
+    <noscript>Enable JavaScript to browse all eight frames and use the demo bag.</noscript>
+  </section>
+  <section id="studio" class="split" aria-labelledby="studioHeading">
+    <div class="labtext">
+      <div class="label"><svg><use href="#sun"/></svg> Frame lab &nbsp;/&nbsp; 01</div>
+      <h2 id="studioHeading">A closer look<br>at <i>Lido.</i></h2>
+      <p>Follow the sweeping brow to the gold-tone hinges. A little lift at the corners gives Lido its signature shape.</p>
+      <div id="studioColours"></div>
+      <button class="cta black" data-show="lido">Shop Lido <svg><use href="#right"/></svg></button>
+    </div>
+    <div id="viewer">
+      <div class="sample"><img loading="lazy" src="assets/images/lido-amber-side.webp" alt="Lido at a three-quarter angle"></div>
+      <div class="controls" hidden>
+        <button data-wire aria-pressed="false">Wireframe</button>
+        <button id="reset" aria-label="Reset view" title="Reset view"><svg><use href="#rotate"/></svg></button>
+        <span id="drag"><svg><use href="#orbit"/></svg>Drag or use arrow keys to rotate</span>
+      </div>
+    </div>
+  </section>
+  <section id="story" class="split" aria-labelledby="storyHeading">
+    <img src="assets/images/jetty.webp" alt="Round black Terra sunglasses by a rocky jetty" width="1260" height="945" loading="lazy">
+    <div>
+      <div class="label"><svg><use href="#sun"/></svg> Our story</div>
+      <h2 id="storyHeading">Born by<br><i>the sea.</i></h2>
+      <p>Vetrovia began with a sketchbook on the Ligurian coast. A café chair gave us the curve of Terra. A row of striped umbrellas lent us their colours. Today, those early sketches live on in a collection of eight acetate frames.</p>
+      <button class="cta yellow" data-show="terra" data-colour="ink">Shop Terra <svg><use href="#right"/></svg></button>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="#top" class="brand">VETROVIA</a>
+  <nav aria-label="Customer service">
+    <button data-open="fit">Size guide</button><button data-open="shipping">Shipping & returns</button><button data-open="privacy">Privacy</button>
+  </nav>
+  <small>Self-initiated Concept · Demo orders only</small>
+</footer>
+<dialog aria-labelledby="title" id="sheet"></dialog>
+<div id="status" role="status" aria-atomic="true"></div>
+</body>
+</html>

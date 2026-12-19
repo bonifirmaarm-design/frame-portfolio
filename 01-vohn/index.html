@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <!-- address -->
+  <link rel="canonical" href="https://bonifirmaarm-design.github.io/frame-portfolio/01-vohn/">
+  <meta property="og:url" content="https://bonifirmaarm-design.github.io/frame-portfolio/01-vohn/">
+  <!-- /address -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Forma 01, a pair of passive bookshelf loudspeakers made in Copenhagen. Explore the construction, plan your setup and book a private listening session.">
+  <meta name="theme-color" content="#e9e6de">
+  <title>VOHN Audio — Forma 01 bookshelf loudspeaker</title>
+  <link rel="icon" href="assets/images/icon.svg">
+  <link rel="preload" href="assets/fonts/DM.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/vendor/gsap.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VOHN Audio — Forma 01 bookshelf loudspeaker">
+  <meta property="og:description" content="Discover Forma 01, a pair of passive bookshelf loudspeakers made in Copenhagen. Explore the construction, plan your setup and book a private listening session.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/01-vohn/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VOHN Audio — Forma 01 bookshelf loudspeaker">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/01-vohn/share.jpg">
+  <!-- /share -->
+</head>
+<body id="top">
+<svg style="position:absolute" width="0" height="0" aria-hidden="true">
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+ <symbol id="orbit" viewBox="0 0 32 22"><path d="M9 10V4.5L4 7m5-2C-5 9.5 1 17 16 17s21-7.5 7-12.5M14 4h4"/></symbol>
+</svg>
+<main>
+ <div class="sequence" id="forma">
+  <i id="cone" class="anchor"></i><i id="inside" class="anchor"></i><i id="specs" class="anchor"></i>
+  <div class="stage">
+   <div class="lighting"></div><div class="darkroom"></div>
+   <div class="titling hero">
+    <div class="lead label"><i></i> Passive bookshelf loudspeaker</div>
+    <h1><span>Forma</span> <span>01</span></h1>
+    <div class="lede">
+     <p>Two drivers in a sealed timber cabinet. <br>Built by hand in Copenhagen.</p>
+     <div class="price">€2,400 <small> / pair</small></div>
+    </div>
+   </div>
+   <div class="product">
+    <img class="fallback" src="assets/images/walnut.webp" alt="Forma 01 two-way loudspeaker with a walnut cabinet">
+    <canvas tabindex="0" role="img" aria-label="Interactive Forma 01. Drag or use left and right arrow keys to rotate. Press Home to reset."></canvas>
+   </div>
+   <div class="vignette"></div>
+   <section class="front hero" aria-label="Forma 01">
+   <header>
+    <a class="brand" href="#top" aria-label="Vohn Audio home"><img src="assets/images/vohn.svg" alt="VOHN"></a>
+    <nav id="links" aria-label="Primary">
+      <a href="#inside">Construction</a>
+      <a href="#system">Placement</a>
+      <a href="#specs">Specifications</a>
+      <a href="#studio">Studio</a>
+    </nav>
+    <a href="#visit" class="visit">Book a listen <svg class="up"><use href="#arr"/></svg></a>
+    <button class="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+   </header>
+
+    <div class="herofoot">
+     <a class="downlink label" aria-label="Explore the build" href="#cone"><span><svg class="down"><use href="#arr"/></svg></span><b>Explore the build</b></a>
+     <span class="hint label"><svg viewBox="0 0 40 22"><path d="M12 5C2 6 1 11 1 12c0 11 38 11 38 0 0-5-7-7-15-7m5-4-5 4 5 4"/></svg>Drag to rotate</span>
+    <div class="finishes" role="group" aria-label="Cabinet finish">
+      <span id="selected" class="label" aria-live="polite">Walnut</span>
+      <button data-wood="walnut" aria-label="Walnut" aria-pressed="true" title="Walnut"></button>
+      <button data-wood="oak" aria-label="White oak" aria-pressed="false" title="White oak"></button>
+      <button data-wood="ash" aria-label="Black ash" aria-pressed="false" title="Black ash"></button>
+    </div>
+
+    </div>
+   </section>
+   <button id="listen" aria-pressed="false" aria-describedby="track">
+     <span class="playmark"><svg viewBox="0 0 24 24"><path d="M6 3.5 21 12 6 20.5Z"/></svg></span>
+     <span id="toggle">Play sound</span>
+     <svg id="wave" viewBox="0 0 121 32" aria-hidden="true"><path/></svg>
+   </button>
+   <small id="track" class="sr-only">An original electronic loop. This is not a recording of the speaker.</small>
+   <section class="macro chapter" aria-label="Bass driver">
+    <div class="label kicker">01 &nbsp; / &nbsp; Pressed paper</div>
+    <h2>Air in <br>motion.</h2>
+    <p>A 165 mm paper cone moves the air you feel as bass. Its soft rubber surround lets the cone travel forward and back without pulling it off centre.</p>
+   </section>
+   <section class="build chapter" aria-label="Construction">
+    <div class="label kicker">02 &nbsp; / &nbsp; Construction</div>
+    <h2>Inside <br>Forma.</h2>
+    <p>A copper voice coil turns an electrical signal into movement. Above it, a silk dome picks out the quietest brush of a cymbal.</p>
+    <button class="under" id="join" aria-pressed="false">Reassemble<svg><use href="#arr"/></svg></button>
+   </section>
+   <div class="drawing">
+     <svg viewBox="-35 -28 330 455" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".89">
+      <rect x="0" y="0" width="264" height="458" rx="8" transform="scale(.83333)"/>
+      <rect x="4" y="4" width="212" height="374" rx="5" stroke-width=".5"/>
+      <g transform="translate(110 94)">
+       <circle r="60"/><circle r="58"/><circle r="51"/><circle r="46"/><circle r="21"/><circle r="18"/><circle r="14"/>
+       <circle r="54" stroke-width="4" stroke-dasharray="3 53.55"/>
+      </g>
+      <g transform="translate(110 245)">
+       <circle r="87"/><circle r="85"/><circle r="74"/><circle r="69"/><circle r="62"/><circle r="58"/><circle r="32"/><circle r="29"/>
+       <circle r="79" stroke-width="5" stroke-dasharray="3 79.73"/>
+      </g>
+      <path d="M87 347h46v13H87Z"/>
+      <path d="M110 -29v419M-18 94h254M-18 245h254" stroke-width=".45" stroke-dasharray="4 3"/>
+      <g class="measure">
+       <path d="M0 -15v-10m0 5h220m0-5v10M228 0h17m-6 0v382m-10 0h16M0 387v8m0-3h220m0-5v8"/>
+       <g stroke="none" text-anchor="middle" fill="currentColor" font-family="Plex" font-size="12">
+         <text x="110" y="412">220 mm</text>
+         <text transform="translate(255 191) rotate(90)">382 mm</text>
+       </g>
+      </g>
+     </svg>
+   </div>
+   <section class="numbers" aria-label="Specifications">
+     <div class="label kicker">03 &nbsp; / &nbsp; Specifications</div>
+     <h2>In numbers.</h2>
+    <dl>
+     <div><dt>Design</dt><dd>Two-way, sealed</dd></div>
+     <div><dt>Drivers</dt><dd>25 mm silk · 165 mm paper</dd></div>
+     <div><dt>Frequency response</dt><dd>52 Hz – 22 kHz (±3 dB)</dd></div>
+     <div><dt>Sensitivity</dt><dd>86 dB / 2.83 V / 1 m</dd></div>
+     <div><dt>Nominal impedance</dt><dd>8 Ω</dd></div>
+     <div><dt>Amplifier power</dt><dd>35 – 120 W per channel</dd></div>
+     <div><dt>Cabinet depth</dt><dd>245 mm</dd></div>
+     <div><dt>Weight</dt><dd>8.6 kg each</dd></div>
+    </dl>
+   </section>
+  </div>
+ </div>
+ <section class="interior">
+   <img src="assets/images/room.webp" loading="lazy" alt="Walnut Forma 01 stereo pair flanking a turntable in an afternoon listening room">
+   <div class="label">04 &nbsp; / &nbsp; At home</div>
+ </section>
+ <section class="room ruled" id="system">
+   <div>
+    <div class="label kicker">Placement guide</div>
+    <h2>Find your<br>sweet spot.</h2>
+    <p>Start with the distance from your chair to the line between the speakers. Use the diagram to set their spacing, then turn each cabinet slightly inward.</p>
+    <label for="distance">Listening distance <output for="distance" id="length">2.0 m</output></label>
+    <input type="range" min="1.2" max="3.2" step="0.1" value="2" id="distance">
+    <p class="note">Keep at least 25 cm clear behind each cabinet. Raise the tweeters to ear level.</p>
+   </div>
+   <figure>
+    <svg viewBox="0 0 400 304" width="100%" aria-label="Placement for a stereo pair" id="plan" role="img">
+     <defs>
+      <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".6" fill="#aaa"/></pattern>
+      <g id="pair"><rect x="-9" y="-10" width="18" height="22" rx="1"/><path d="M-9 9h18" stroke="#131313"/></g>
+     </defs>
+     <path fill="url(#grid)" d="M0 0h400v304H0z"/>
+     <path id="ray" d="M119 67L200 207 281 67" stroke="#ef6e39" fill="none" stroke-dasharray="3"/>
+     <g fill="#e2dfd5"><use href="#pair" id="left"/><use href="#pair" id="right"/></g>
+     <path d="M12 50H388" stroke="#beb8aa"/>
+     <path id="line" stroke="#a49e95" fill="none"/>
+     <text x="200" y="24" text-anchor="middle" fill="#fff" id="breadth">2.31 m</text>
+     <g id="listener" fill="#eb672f"><circle r="7"/><circle r="12" stroke="currentColor" fill="none"/></g>
+    </svg>
+    <figcaption class="label">Stereo pair &nbsp; / &nbsp; Centre to centre</figcaption>
+   </figure>
+ </section>
+ <section class="studio" id="studio">
+   <img src="assets/images/craft.webp" loading="lazy" alt="Oiling a walnut baffle before fitting the drivers">
+   <div class="story"><div class="label kicker">05 &nbsp; / &nbsp; The studio</div>
+    <h2>A small room in Nørrebro.</h2>
+    <p>Our first listening room was an apartment above a cabinet shop. Most monitors crowded the furniture. A smaller enclosure took away the low notes in our favourite records.</p>
+    <p>We went downstairs and built the first Forma with our neighbour, a furniture maker. Today we still match the grain by hand and measure every pair together in Copenhagen.</p>
+   </div>
+ </section>
+ <section class="questions ruled">
+  <h2>Owner’s guide.</h2>
+  <div>
+   <details><summary>What comes with a pair?</summary><p>Two matched Forma 01 loudspeakers, eight isolation pads, our printed placement guide and a measurement sheet for your pair. Stands and cables are sold separately.</p></details>
+   <details><summary>Can I connect my turntable?</summary><p>Yes. Connect your turntable to a stereo amplifier with a phono stage, or use an external phono preamp. Forma is passive and needs an amplifier.</p></details>
+   <details><summary>Where do you deliver?</summary><p>We ship from Copenhagen to the European Union. The pair price includes delivery and Danish VAT. Allow four to six weeks for construction and testing.</p></details>
+   <details><summary>Can the speakers be repaired?</summary><p>Every driver is individually replaceable. Our studio covers defects in materials or workmanship for five years and offers paid servicing after the warranty period.</p></details>
+  </div>
+ </section>
+ <section id="visit" class="contact ruled">
+  <div>
+   <div class="label kicker">06 &nbsp; / &nbsp; Private sessions</div>
+   <h2>Bring your <br>own record.</h2>
+   <p>Spend 45 minutes with a pair in our Copenhagen studio. We’ll arrange a time by email. Sessions are free, Tuesday to Saturday.</p>
+  </div>
+  <form data-endpoint="" method="post">
+   <label for="name">Your name</label>
+   <input type="text" name="name" id="name" autocomplete="name" required minlength="2" maxlength="80" pattern=".*\S.*\S.*">
+   <label for="email">Email address</label>
+   <input type="email" name="email" id="email" autocomplete="email" required maxlength="160" pattern=".+@.+\..+">
+   <label for="record">What would you like to hear? <small>(Optional)</small></label>
+   <input type="text" name="record" id="record" maxlength="200">
+   <button class="dark" type="submit">Request a session <svg class="up"><use href="#arr"/></svg></button>
+   <p class="note" role="status">Demo booking. No data will be sent.</p>
+  </form>
+ </section>
+</main>
+<footer><img src="assets/images/vohn.svg" alt="VOHN"><span class="label">Self-initiated Concept</span><a href="#top">Back to top <svg class="vert"><use href="#arr"/></svg></a></footer>
+</body></html>

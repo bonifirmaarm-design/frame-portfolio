@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="184" viewBox="0 0 510 184">
+<defs>
+<path id="p" fill-rule="evenodd" d="M1 3Q40 -3 64 1C89 4 99 24 99 54C99 93 79 111 42 110L42 157Q19 157 1 159ZM42 33V78C55 78 59 70 59 54Q59 32 42 33Z"/>
+<g id="letters" fill-rule="evenodd">
+<use href="#p" transform="translate(6 25) rotate(-5)"/>
+<path d="M102 95Q98 13 154 12Q209 11 209 94Q209 174 158 174Q105 174 102 95ZM146 93Q147 143 157 143Q168 143 166 93Q165 43 154 43Q143 43 146 93Z"/>
+<path d="M207 164L215 8L261 8L273 86L284 6H331L341 164H303L300 77L287 164H257L244 77L243 164Z"/>
+<use href="#p" transform="translate(348 8) rotate(4)"/>
+<path d="M416 169L450 17L504 25L509 183L472 177L472 151L458 149L453 174ZM462 119L475 121L477 62Z"/>
+</g></defs>
+<use href="#letters" fill="#54132c" transform="translate(0 3) scale(1 .975)" stroke="#54132c" stroke-width="8" stroke-linejoin="round"/>
+<use href="#letters" transform="scale(1 .958)" fill="#fff5ce"/>
+</svg>

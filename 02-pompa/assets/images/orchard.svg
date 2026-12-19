@@ -1,0 +1,30 @@
+<svg viewBox="0 0 600 700" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="window"><path d="M0 700V305a300 300 0 0 1 600 0V700Z"/></clipPath>
+<g id="tree" stroke-width="5" stroke="#54132c">
+<path fill="none" stroke-width="14" d="M0 0v-220"/>
+<path fill="#44764a" d="M-25 -60Q-110 -35 -85 -125Q-147 -190 -65 -215Q-34 -305 28 -245Q113 -263 79 -187Q144 -102 68 -109Q70 -27 -25 -60Z"/>
+<g fill="#ffc229"><circle r="23" cy="-180" cx="-64"/><circle r="23" cy="-218"/><circle r="23" cy="-152" cx="47"/><circle r="23" cy="-99" cx="-24"/></g>
+</g>
+</defs>
+<g clip-path="url(#window)" stroke="#54132c" stroke-width="6">
+<path fill="#ffc229" d="M0 0H600V700H0Z"/>
+<circle cx="394" cy="205" r="115" fill="#fff5ce"/>
+<path fill="none" d="M165 183q22 0 32 17q5 -27 31 -32M258 125q18 4 22 17q8 -21 25 -21"/>
+<path fill="#ff7397" d="M-10 298Q49 214 105 232Q185 257 263 290Q490 280 655 209V510H0Z"/>
+<path fill="#64c8c0" d="M-12 311H627V578H0Z"/>
+<path fill="none" stroke="#fff5ce" d="M11 348h145m-78 20h82m310 -38h95m-83 29h49"/>
+<path fill="#fff5ce" d="M-15 458Q263 380 617 520V707H0Z"/>
+<use href="#tree" x="48" y="506"/><use href="#tree" x="563" y="503"/>
+<path fill="#fff5ce" d="M131 551V318H467V551Z"/><path fill="#54132c" d="M165 450V343H430V450Z"/>
+<path fill="#ff7299" d="M95 313L145 232H457L503 313V333H95Z"/>
+<path stroke="none" fill="#fff5ce" d="M165 237H205L182 329H126ZM252 237H291L286 329H229ZM335 237H375L391 329H334ZM419 237H454L498 315V329H444Z"/>
+<path fill="#ffc229" d="M105 443H488V462H105Z"/>
+<path fill="#ff7299" d="M131 466H467V546H131Z"/>
+<path fill="none" stroke-width="15" d="M151 480v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55m24 -55v55"/>
+<path fill="#ffc229" d="M202 445v-52h25v52h-25m28 0v-52h25v52h-25"/>
+<path fill="#b3d633" d="M346 445v-52h25v52h-25m28 0v-52h25v52h-25"/>
+<path fill="#457848" d="M0 490Q130 492 201 624Q292 606 361 664Q515 556 603 593V715H0Z"/>
+<use href="#tree" x="551" y="699"/><use href="#tree" x="91" y="785"/>
+<path fill="none" d="M0 700V305a300 300 0 0 1 600 0V700Z" stroke-width="15"/>
+</g></svg>

@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <!-- address -->
+  <link rel="canonical" href="https://bonifirmaarm-design.github.io/frame-portfolio/06-architecture/">
+  <meta property="og:url" content="https://bonifirmaarm-design.github.io/frame-portfolio/06-architecture/">
+  <!-- /address -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#242720" />
+    <title>Casa Bruma, Comporta — Serão Architecture</title>
+    <meta
+      name="description"
+      content="Visit Casa Bruma, a limestone courtyard home on the Portuguese coast. Explore its architecture by day and night, lift the roof of a scale model and step inside four rooms."
+    />
+    <meta
+      property="og:description"
+      content="A courtyard house among the pines of Comporta, Portugal. See its rooms, plan and architectural model."
+    />
+    <meta
+      property="og:image:alt"
+      content="A long limestone house and a reflecting pool under maritime pines"
+    />
+    <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/instrument-serif-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="assets/fonts/Albert-Sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/images/day.webp" as="image" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+    <!-- share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Casa Bruma, Comporta — Serão Architecture">
+  <meta property="og:description" content="Visit Casa Bruma, a limestone courtyard home on the Portuguese coast. Explore its architecture by day and night, lift the roof of a scale model and step inside four rooms.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/06-architecture/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Casa Bruma, Comporta — Serão Architecture">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bonifirmaarm-design.github.io/frame-portfolio/06-architecture/share.jpg">
+  <!-- /share -->
+</head>
+  <body>
+    <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <path
+          id="emblem"
+          fill="currentColor"
+          stroke="none"
+          d="M0 29V0h29v29h-5V5H5v24z M9 29V9h11v20h-4V13h-3v16z"
+        />
+        <path id="arr" d="M2 12h19M13 4l8 8-8 8" />
+        <path id="go" d="M5 19 19 5M5 5h14v14" />
+        <path id="plus" d="M4 12h16M12 4v16" />
+        <g id="sun">
+          <circle cx="12" cy="12" r="4.65" />
+          <path
+            d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"
+          />
+        </g>
+        <path id="moon" d="M14 2A10 10 0 1 0 22 15 9 9 0 0 1 14 2Z" />
+        <g id="cube">
+          <path
+            d="M12 1.6 21 6.8v10.4l-9 5.2-9-5.2V6.8L12 1.6Zm0 10.4v10.4M3 6.8l9 5.2 9-5.2M12 2v3m0 2v3m0 2-2 1m-2 1-3 2m9-3 2 1m2 1 2 1"
+          />
+        </g>
+        <path id="reset-camera" d="M5 7a8.6 8.6 0 1 1-1 8M4 2v6h6" />
+      </defs>
+    </svg>
+    <a href="#house" class="skip">Skip to house</a>
+    <main>
+      <section id="home" class="hero" aria-label="Exterior">
+        <div class="landscape">
+          <img
+            class="day-view"
+            alt="Afternoon sun on a single-storey limestone house. An L-shaped portico shelters a pool beneath the pines."
+            src="assets/images/day.webp"
+            width="1672"
+            height="941"
+            fetchpriority="high"
+          />
+          <img
+            class="night-view"
+            alt=""
+            src="assets/images/night.webp"
+            width="1672"
+            height="941"
+            fetchpriority="low"
+          />
+        </div>
+        <header>
+          <a class="brand" href="#home" aria-label="Serão home"
+            ><svg aria-hidden="true" viewBox="0 0 29 29"><use href="#emblem" /></svg>Serão</a
+          >
+          <nav id="links" aria-label="Main">
+            <a href="#house">Architecture</a><a href="#rooms">Interiors</a><a href="#plan">Floor plan</a
+            ><a href="#practice">Studio</a>
+          </nav>
+          <a href="#consult" class="enquire"
+            >Book a consultation <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#go" /></svg
+          ></a>
+          <button id="menu" aria-label="Open menu" aria-controls="links" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </header>
+        <button class="pin pin-living" data-visit="0" aria-label="View living room" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#plus" /></svg><span>Living room</span>
+        </button>
+        <button class="pin pin-kitchen" data-visit="1" aria-label="View kitchen" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#plus" /></svg><span>Kitchen</span>
+        </button>
+        <div class="mast">
+          <p class="small"><span>Private residence</span><span>Comporta, Portugal</span></p>
+          <h1>Casa <em>Bruma</em></h1>
+        </div>
+        <div class="hero-bottom">
+          <a href="#house" class="explore"
+            ><span class="circle"
+              ><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arr" /></svg></span
+            >Explore the house</a
+          >
+          <div class="light" role="group" aria-label="Exterior lighting">
+            <button id="day" aria-label="Afternoon light" aria-pressed="true">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#sun" /></svg>
+            </button>
+            <div class="time">
+              <input
+                id="hour"
+                type="range"
+                min="0"
+                max="100"
+                step="1"
+                value="0"
+                aria-label="Light from afternoon to night"
+                aria-valuetext="Afternoon, 17:00"
+              /><output id="clock" for="hour" aria-live="off">17:00</output>
+            </div>
+            <button id="night" aria-label="Night lighting" aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#moon" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="block house" id="house" aria-labelledby="model-title">
+        <div class="rule small">
+          <span>01 &nbsp; / &nbsp; Architecture</span><span>Alentejo &nbsp; • &nbsp; 38°23′ N</span>
+        </div>
+        <div class="spread">
+          <div class="copy">
+            <h2 id="model-title">
+              A house in<br />
+              <em>two lines.</em>
+            </h2>
+            <p>
+              One wing follows the afternoon sun. The other turns its back on the Atlantic wind. Between them,
+              a sheltered courtyard holds a long pool and the shadow of a single pine.
+            </p>
+            <dl>
+              <div>
+                <dt>Interior</dt>
+                <dd>168 m²</dd>
+              </div>
+              <div>
+                <dt>Storeys</dt>
+                <dd>01</dd>
+              </div>
+              <div>
+                <dt>Pool length</dt>
+                <dd>10 m</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="viewer">
+            <div class="model" id="model">
+              <img
+                id="scale"
+                src="assets/images/model.webp"
+                width="1200"
+                height="900"
+                alt="Architectural scale model of Casa Bruma looking into the two wings and courtyard"
+                loading="lazy"
+              />
+              <canvas
+                id="maquette"
+                role="img"
+                tabindex="0"
+                aria-label="Three-dimensional scale model of Casa Bruma. Drag to orbit, use arrow keys to rotate and tilt, or press Home to reset."
+              ></canvas>
+            </div>
+            <span class="small orbit">Drag to rotate</span>
+            <div class="view-actions">
+              <button id="roof" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#go" /></svg><span>Lift roof</span>
+              </button>
+              <button id="wire" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#cube" /></svg>Wireframe
+              </button>
+              <button id="reset" aria-label="Reset model view">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#reset-camera" /></svg>
+              </button>
+            </div>
+            <p class="base-note small">Courtyard view &nbsp; / &nbsp; Study model</p>
+          </div>
+        </div>
+      </section>
+      <section id="rooms" class="rooms" aria-label="Interior gallery">
+        <div class="rule small">
+          <span>02 &nbsp; / &nbsp; Interiors</span><span class="counter">01 / 04</span>
+        </div>
+        <div class="slide">
+          <img
+            loading="lazy"
+            src="assets/images/living.webp"
+            width="1086"
+            height="710"
+            alt="Paper lantern and linen sofa facing the pine courtyard"
+          />
+        </div>
+        <button class="expand" aria-label="Enlarge photograph" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10V2h8m4 0h8v8m0 4v8h-8m-4 0H2v-8" /></svg>
+        </button>
+        <div class="slide-copy" aria-live="polite">
+          <h2>Living room</h2>
+          <p>The glass slides away and the eaves become a ceiling for summer lunches.</p>
+        </div>
+        <div class="thumbs" role="group" aria-label="Select room">
+          <button data-slide="0" aria-label="Living room" aria-pressed="true">
+            <img src="assets/images/living.webp" width="1086" height="710" loading="lazy" alt="" />
+          </button>
+          <button data-slide="1" aria-label="Kitchen" aria-pressed="false">
+            <img src="assets/images/kitchen.webp" width="1086" height="710" loading="lazy" alt="" />
+          </button>
+          <button data-slide="2" aria-label="Bedroom" aria-pressed="false">
+            <img src="assets/images/bedroom.webp" width="1086" height="710" loading="lazy" alt="" />
+          </button>
+          <button data-slide="3" aria-label="Bath" aria-pressed="false">
+            <img src="assets/images/bath.webp" width="1086" height="710" loading="lazy" alt="" />
+          </button>
+        </div>
+        <div class="turns">
+          <button class="circle prev" aria-label="Previous room">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arr" /></svg>
+          </button>
+          <button class="circle next" aria-label="Next room">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arr" /></svg>
+          </button>
+        </div>
+      </section>
+      <section id="plan" class="block plan" aria-labelledby="plan-title">
+        <div class="rule small">
+          <span>03 &nbsp; / &nbsp; Floor plan</span><span>Ground floor &nbsp; • &nbsp; 168 m²</span>
+        </div>
+        <div class="map-spread">
+          <div class="board">
+            <img
+              src="assets/images/plan.svg"
+              width="680"
+              height="570"
+              loading="lazy"
+              alt="L-shaped plan. The kitchen links the living room to a short passage leading to the bathroom and bedroom."
+            />
+            <div class="cells" role="group" aria-label="Select a room on the floor plan">
+              <button class="plot" data-room="0" aria-label="Living room" aria-pressed="true">
+                <span>01</span>
+              </button>
+              <button class="plot" data-room="1" aria-label="Kitchen" aria-pressed="false">
+                <span>02</span>
+              </button>
+              <button class="plot" data-room="2" aria-label="Bedroom" aria-pressed="false">
+                <span>03</span>
+              </button>
+              <button class="plot" data-room="3" aria-label="Bath" aria-pressed="false">
+                <span>04</span>
+              </button>
+            </div>
+          </div>
+          <div class="key">
+            <h2 id="plan-title">Room <em>by room.</em></h2>
+            <p>Select a space to explore its interior.</p>
+            <div class="legend">
+              <button data-room="0" aria-pressed="true"><span>01</span>Living room <span>54 m²</span></button>
+              <button data-room="1" aria-pressed="false"><span>02</span>Kitchen <span>54 m²</span></button>
+              <button data-room="2" aria-pressed="false"><span>03</span>Bedroom <span>36 m²</span></button>
+              <button data-room="3" aria-pressed="false"><span>04</span>Bath <span>16 m²</span></button>
+              <div><span></span>Passage <span>8 m²</span></div>
+            </div>
+            <div class="selection" aria-live="polite">
+              <button class="plan-preview" aria-haspopup="dialog">
+                <img src="assets/images/living.webp" width="1086" height="710" loading="lazy" alt="" /><span
+                  >View living room</span
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#go" /></svg>
+              </button>
+              <p>The glass slides away and the eaves become a ceiling for summer lunches.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="practice" class="practice">
+        <div>
+          <div class="small">04 &nbsp; / &nbsp; Studio Serão</div>
+          <h2>Drawn <em>from place.</em></h2>
+          <p>
+            Serão is a residential architecture and interiors practice in Lisbon. We start on site, tracing the
+            path of a shadow and listening for the wind before drawing a room.
+          </p>
+          <p>
+            From the first feasibility study to the final joinery detail, we design each house around the
+            people who will come home to it.
+          </p>
+        </div>
+        <img
+          loading="lazy"
+          src="assets/images/night.webp"
+          width="1672"
+          height="941"
+          alt="Casa Bruma’s limestone portico and pool illuminated at night"
+        />
+      </section>
+      <section class="block consult" id="consult">
+        <div class="rule small">
+          <span>05 &nbsp; / &nbsp; Consultations</span><span>Lisbon, Portugal</span>
+        </div>
+        <div class="split">
+          <div>
+            <h2>
+              Tell us about<br />
+              <em>your site.</em>
+            </h2>
+            <p>
+              An introductory conversation looks at the land, your brief and what to investigate before you
+              build.
+            </p>
+          </div>
+          <form data-endpoint="" method="post">
+            <label>Your name<input name="name" required autocomplete="name" maxlength="100" /></label>
+            <label
+              >Email address<input name="email" type="email" required autocomplete="email" maxlength="180"
+            /></label>
+            <label class="long"
+              >Project type<select name="project">
+                <option>New residence</option>
+                <option>Renovation</option>
+                <option>Interior architecture</option>
+                <option>Feasibility study</option>
+              </select></label
+            >
+            <label class="long"
+              >Tell us about the site and your plans<textarea
+                name="details"
+                rows="3"
+                minlength="12"
+                maxlength="2000"
+                required
+              ></textarea>
+            </label>
+            <button class="request" type="submit" disabled>
+              <span>Preview enquiry</span> <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#go" /></svg>
+            </button>
+            <p role="status">Demo only. Details stay in this browser.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="#home" class="brand" aria-label="Serão home"
+        ><svg aria-hidden="true" viewBox="0 0 29 29"><use href="#emblem" /></svg>Serão</a
+      >
+      <p>Self-initiated Concept</p>
+      <a href="#home" class="back"
+        >Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arr" /></svg
+      ></a>
+    </footer>
+    <dialog id="visit" aria-labelledby="visit-title">
+      <div class="lightbox">
+        <header class="light-head">
+          <p class="small counter">01 / 04</p>
+          <h2 id="visit-title">Living room</h2>
+          <button class="dismiss" aria-label="Close photograph">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#plus" /></svg>
+          </button>
+        </header>
+        <div class="source">
+          <img loading="lazy" src="assets/images/living.webp" alt="Living room with a paper lantern" />
+        </div>
+        <div class="light-foot">
+          <p class="room-description"></p>
+          <div class="turns">
+            <button class="circle prev" aria-label="Previous photograph">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arr" /></svg>
+            </button>
+            <button class="circle next" aria-label="Next photograph">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arr" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/vendor/ScrollTrigger.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
