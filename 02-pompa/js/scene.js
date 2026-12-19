@@ -543,8 +543,10 @@ export async function makeScene(canvas, flavours, reduced) {
   const clamp = (x) => Math.max(0, Math.min(x, 1));
   const smooth = (x) => x * x * (3 - 2 * x);
   function size() {
+    if (shop.classList.contains('flat')) return;
     w = canvas.clientWidth;
     h = canvas.clientHeight;
+    if (!w || !h) return;
     portrait = w <= h;
     baseDpr = Math.min(devicePixelRatio, low ? 1.2 : 1.75, Math.sqrt((low ? 1450000 : 2500000) / (w * h)));
     render.setPixelRatio(baseDpr * budget);
@@ -556,7 +558,8 @@ export async function makeScene(canvas, flavours, reduced) {
   }
   function frame(now) {
     raf = 0;
-    if (!active || document.hidden) return;
+    // A queued animation frame must not hide the posters after context loss.
+    if (!active || document.hidden || !w || !h || shop.classList.contains('flat')) return;
     // Only downshift after consecutive slow frames. Ignore long sleeps
     // and isolated first-use shader compilation stalls.
     if (last && now - last < 500 && now - last > 45) sustained++;
@@ -654,7 +657,8 @@ export async function makeScene(canvas, flavours, reduced) {
     if (!reduced && (u < 1 || switchTween?.isActive())) wake();
   }
   function wake() {
-    if (!raf && active && !document.hidden) raf = requestAnimationFrame(frame);
+    if (!raf && active && !document.hidden && !shop.classList.contains('flat'))
+      raf = requestAnimationFrame(frame);
   }
   size();
   new ResizeObserver(size).observe(canvas);
